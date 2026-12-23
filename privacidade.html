@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DaCapo · Política de privacidade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8ece9);--verde:light-dark(#123d33,#7fc4ad);--ouro:light-dark(#9a7a2c,#d8b867);--linha:light-dark(#e3e0d6,#25322f);--suave:light-dark(#f4f1ea,#13201d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;color:var(--verde);line-height:1.1}
+a{color:var(--verde)}
+html{scroll-padding-top:72px}
+.scroll{overflow-x:auto}
+header{background:#123d33;color:#fff}
+header .in{max-width:860px;margin:0 auto;padding:40px 20px 36px}
+header h1{color:#fff;font-size:clamp(32px,6vw,48px);margin:0 0 10px}
+header p{margin:0;color:#dfe9e4;max-width:62ch}
+.marca{display:flex;align-items:center;gap:10px;font-family:'Libre Caslon Text',Georgia,serif;font-size:22px;margin-bottom:22px;color:#e9cd96;text-decoration:none}
+.marca span{width:34px;height:34px;border-radius:10px;border:1.5px solid #e9cd96;display:grid;place-items:center;font-size:18px}
+.resumo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:26px}
+.resumo div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px 16px;font-size:15px;color:#fff}
+.resumo b{display:block;color:#e9cd96;font-weight:600;margin-bottom:2px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--linha);z-index:2}
+nav .scroll{display:flex;gap:6px;max-width:860px;margin:0 auto;padding:8px 14px}
+nav a{flex:none;text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px;color:var(--verde)}
+nav a:hover,nav a:focus-visible{background:var(--suave)}
+@media(max-width:900px){nav{position:static}}
+main{max-width:860px;margin:0 auto;padding:10px 20px 60px}
+main h2{font-size:clamp(24px,4vw,30px);margin:42px 0 10px}
+main li{margin:6px 0}
+.caixa{background:var(--suave);border:1px solid var(--linha);border-radius:16px;padding:18px 20px;margin:16px 0}
+.passos{counter-reset:p;list-style:none;padding:0}
+.passos li{counter-increment:p;position:relative;padding-left:44px;margin:12px 0}
+.passos li::before{content:counter(p);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--verde);color:var(--bg);display:grid;place-items:center;font-weight:600;font-size:14px}
+.atual{color:var(--ouro);font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--linha);vertical-align:top}
+th{color:var(--verde);font-weight:600}
+</style>
+</head>
+<body>
+<header><div class="in">
+<a class="marca" href="./"><span aria-hidden="true">♪</span>DaCapo</a>
+<h1>Política de privacidade</h1>
+<p>O DaCapo organiza partituras, ensaios, eventos e recados de orquestras e ministérios de louvor. Ele foi feito para guardar tudo no Google Drive do próprio maestro, e não em servidores do aplicativo.</p>
+<div class="resumo">
+<div><b>Onde ficam os dados</b>No Google Drive e no Google Planilhas do maestro responsável.</div>
+<div><b>O que não fazemos</b>Não vendemos dados, não mostramos anúncios e não rastreamos você.</div>
+<div><b>Exclusão</b>Dentro do próprio app, a qualquer momento. <a href="#excluir" style="color:#e9cd96">Veja como</a>.</div>
+</div>
+</div></header>
+<nav aria-label="Seções"><div class="scroll">
+<a href="#quem">Quem somos</a><a href="#dados">Dados usados</a><a href="#onde">Onde ficam</a><a href="#google">Google</a><a href="#compartilha">Com quem</a><a href="#excluir">Excluir dados</a><a href="#direitos">Seus direitos</a><a href="#contato">Contato</a>
+</div></nav>
+<main>
+<p class="atual">Atualizada em 22 de dezembro de 2026.</p>
+<h2 id="quem">Quem somos e quem cuida dos dados</h2>
+<p>O DaCapo é um aplicativo para Android e para a web. Cada orquestra ou ministério usa o DaCapo com a conta Google do seu <b>maestro responsável</b>, que decide quem entra, o que cada músico vê e quais dados são cadastrados. Para a LGPD (Lei 13.709/2018), o maestro responsável (ou a igreja que ele representa) é o <b>controlador</b> dos dados do seu grupo. O desenvolvedor do DaCapo fornece o aplicativo e não recebe nem guarda esses dados em servidores próprios.</p>
+<h2 id="dados">Que dados o app usa</h2>
+<div class="scroll"><table>
+<thead><tr><th>Dado</th><th>De quem</th><th>Para quê</th></tr></thead>
+<tbody>
+<tr><td>Nome e e-mail da conta Google</td><td>Maestro responsável</td><td>Entrar no app e criar a pasta do DaCapo no Drive dele</td></tr>
+<tr><td>Nome, telefone, data de nascimento, e-mail (opcional), instrumentos, vozes e ministérios</td><td>Músicos, cadastrados pelo maestro</td><td>Organizar o grupo, enviar convites e mostrar aniversariantes</td></tr>
+<tr><td>Foto de perfil</td><td>Quem decidir enviar</td><td>Mostrar quem é quem no app</td></tr>
+<tr><td>Mensagens do chat e recados</td><td>Maestro e músicos</td><td>Comunicação dentro do ministério</td></tr>
+<tr><td>Partituras, áudios, letras, cifras, eventos, escalas e patrimônio</td><td>Maestro</td><td>A função principal do app</td></tr>
+<tr><td>Fotos e dados de itens do patrimônio</td><td>Maestro</td><td>Controle de instrumentos e equipamentos</td></tr>
+</tbody>
+</table></div>
+<p>O app usa a <b>câmera</b> e a <b>galeria</b> só quando você toca para tirar ou escolher uma foto, e as <b>notificações</b> para avisar de eventos e mensagens. O app não usa sua localização, seus contatos ou o microfone, não mostra anúncios e não usa ferramentas de rastreamento ou de análise de terceiros.</p>
+<h2 id="onde">Onde os dados ficam guardados</h2>
+<ul>
+<li>Tudo fica na conta Google do maestro responsável: na pasta <b>“DaCapo”</b> do Google Drive, na planilha <b>“Base DaCapo”</b> e em scripts do Google Apps Script criados na conta dele.</li>
+<li>Os músicos <b>não precisam de conta Google</b>. Eles entram por um <b>link pessoal</b> que só abre o que o maestro liberou para eles.</li>
+<li>No celular, o app guarda só o necessário para funcionar (o link pessoal e o que já foi lido), e isso é apagado ao sair do app ou ao desinstalá-lo.</li>
+</ul>
+<h2 id="google">Uso das informações do Google</h2>
+<div class="caixa">
+<p style="margin-top:0">O DaCapo pede ao maestro só estas permissões do Google:</p>
+<ul>
+<li><b>Arquivos criados pelo DaCapo no Google Drive</b> (<code>drive.file</code>): o app acessa apenas a pasta, a planilha e os arquivos que ele mesmo criou. Ele não vê os outros arquivos do Drive.</li>
+<li><b>Criar e publicar os scripts do DaCapo no Google Apps Script</b>: o app usa isso para montar o link do maestro, os links pessoais dos músicos e os links de visitantes, todos na conta do próprio maestro.</li>
+<li><b>Nome e e-mail</b> da conta, para identificar o maestro.</li>
+</ul>
+<p style="margin-bottom:0">O uso e a transferência, para qualquer outro aplicativo, de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. Os dados do Google não são usados para publicidade, não são vendidos e não são usados para treinar modelos de inteligência artificial.</p>
+</div>
+<h2 id="compartilha">Com quem os dados são compartilhados</h2>
+<ul>
+<li><b>Google</b>: guarda os dados na conta do maestro (Drive, Planilhas e Apps Script) e faz o login.</li>
+<li><b>is.gd</b>: serviço que encurta os links de convite e de visitantes. O endereço completo do link é enviado a ele para gerar o link curto.</li>
+<li><b>Membros do mesmo ministério</b>: veem nome, foto, aniversário (dia e mês), mensagens do chat e os eventos em que estão escalados.</li>
+<li><b>Visitantes</b>: quem recebe um link de visitante vê só os eventos e as partituras daquele instrumento, até a data de validade escolhida pelo maestro.</li>
+<li>Quando você usa os botões de enviar convite ou aviso, a mensagem é aberta no app que você escolher (WhatsApp, SMS, e-mail, Telegram), seguindo a política desse app.</li>
+</ul>
+<p>Não vendemos nem alugamos dados pessoais.</p>
+<h2 id="excluir">Como excluir seus dados</h2>
+<div class="caixa">
+<p style="margin-top:0"><b>Se você é músico:</b></p>
+<ol class="passos">
+<li>Abra o DaCapo (pelo app ou pelo seu link pessoal).</li>
+<li>Na tela <b>Início</b>, toque em <b>Privacidade e exclusão de dados</b>.</li>
+<li>Toque em <b>Excluir meus dados</b> e confirme.</li>
+</ol>
+<p>Na hora, são apagados o seu cadastro, a sua foto, as mensagens que você escreveu no chat e o seu link pessoal. As partituras e os eventos continuam com o maestro, porque pertencem ao grupo.</p>
+<p><b>Se você é o maestro responsável:</b> em <b>Configurações → Conta</b>, toque em <b>Excluir o DaCapo e todos os dados</b>. A pasta “DaCapo” vai para a lixeira do seu Google Drive (onde fica 30 dias antes de sumir de vez) e todos os links param de funcionar.</p>
+<p style="margin-bottom:0"><b>Sem acesso ao app?</b> Peça ao maestro do seu grupo para excluir o seu cadastro, ou escreva para o contato abaixo com o assunto “Excluir meus dados do DaCapo”, informando o seu nome e o nome do grupo. Respondemos em até 15 dias.</p>
+</div>
+<p>Desinstalar o app apaga do celular o que ele guardou, mas não apaga o seu cadastro no grupo: para isso, use as opções acima.</p>
+<h2 id="direitos">Seus direitos</h2>
+<p>Pela LGPD, você pode pedir confirmação de que seus dados são tratados, acesso, correção, anonimização, portabilidade e exclusão, além de informações sobre com quem eles são compartilhados. Como os dados ficam com o maestro do seu grupo, o caminho mais rápido é falar com ele; o desenvolvedor também ajuda pelo contato abaixo. Você pode ainda reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+<h2 id="criancas">Crianças e adolescentes</h2>
+<p>O DaCapo não é direcionado a crianças. Quando um músico menor de idade participa do grupo, o cadastro deve ser feito pelo maestro com o consentimento de um dos pais ou responsável.</p>
+<h2 id="seguranca">Segurança</h2>
+<p>Os dados trafegam com criptografia (HTTPS) e ficam protegidos pela segurança da conta Google do maestro. O link pessoal funciona como uma chave: não o compartilhe. Se ele vazar, o maestro pode gerar um novo, e o antigo deixa de funcionar na hora.</p>
+<h2 id="mudancas">Mudanças nesta política</h2>
+<p>Se esta política mudar, a data no topo será atualizada e, quando a mudança for importante, avisaremos no aplicativo.</p>
+<h2 id="contato">Contato</h2>
+<div class="caixa">
+<p style="margin:0">Desenvolvedor do DaCapo<br>E-mail: <a href="mailto:silveira1000df@gmail.com">silveira1000df@gmail.com</a></p>
+</div>
+</main>
+</body>
+</html>
