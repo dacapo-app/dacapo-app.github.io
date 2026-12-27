@@ -1,0 +1,10 @@
+{
+ "versao": 1,
+ "obs": "Cada item e o codigo SHA-256 de um e-mail de maestro. Tipos: isento (sem prazo) ou cortesia (ate a data).",
+ "lista": [
+  {
+   "h": "ba59e2756a608f57c9ae199c153ee0e56fb76d7283bf46bd75be2967a72aa730",
+   "tipo": "isento"
+  }
+ ]
+}
