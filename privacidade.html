@@ -56,7 +56,7 @@ th{color:var(--verde);font-weight:600}
 <a href="#quem">Quem somos</a><a href="#dados">Dados usados</a><a href="#onde">Onde ficam</a><a href="#google">Google</a><a href="#compartilha">Com quem</a><a href="#excluir">Excluir dados</a><a href="#direitos">Seus direitos</a><a href="#contato">Contato</a>
 </div></nav>
 <main>
-<p class="atual">Atualizada em 22 de dezembro de 2026.</p>
+<p class="atual">Atualizada em 26 de dezembro de 2026.</p>
 <h2 id="quem">Quem somos e quem cuida dos dados</h2>
 <p>O DaCapo é um aplicativo para Android e para a web. Cada orquestra ou ministério usa o DaCapo com a conta Google do seu <b>maestro responsável</b>, que decide quem entra, o que cada músico vê e quais dados são cadastrados. Para a LGPD (Lei 13.709/2018), o maestro responsável (ou a igreja que ele representa) é o <b>controlador</b> dos dados do seu grupo. O desenvolvedor do DaCapo fornece o aplicativo e não recebe nem guarda esses dados em servidores próprios.</p>
 <h2 id="dados">Que dados o app usa</h2>
@@ -77,6 +77,8 @@ th{color:var(--verde);font-weight:600}
 <li>Tudo fica na conta Google do maestro responsável: na pasta <b>“DaCapo”</b> do Google Drive, na planilha <b>“Base DaCapo”</b> e em scripts do Google Apps Script criados na conta dele.</li>
 <li>Os músicos <b>não precisam de conta Google</b>. Eles entram por um <b>link pessoal</b> que só abre o que o maestro liberou para eles.</li>
 <li>No celular, o app guarda só o necessário para funcionar (o link pessoal e o que já foi lido), e isso é apagado ao sair do app ou ao desinstalá-lo.</li>
+<li>Para funcionar sem internet, o app Android guarda na área privada do próprio app uma cópia das partituras e dos áudios já abertos e do último repertório recebido. Essa cópia fica só no aparelho, pode ser apagada em “Liberar este espaço” e é removida ao sair da conta ou desinstalar o app.</li>
+<li>Se o app apresentar um erro, ele anota a mensagem técnica no próprio aparelho (sem senhas, links pessoais ou e-mails). Esse registro só sai do celular se você tocar em <b>“Enviar relatório de problema”</b> e escolher por onde enviar.</li>
 </ul>
 <h2 id="google">Uso das informações do Google</h2>
 <div class="caixa">
@@ -91,6 +93,8 @@ th{color:var(--verde);font-weight:600}
 <h2 id="compartilha">Com quem os dados são compartilhados</h2>
 <ul>
 <li><b>Google</b>: guarda os dados na conta do maestro (Drive, Planilhas e Apps Script) e faz o login.</li>
+<li><b>Google Play</b>: quando você instala o app pelo link do convite, a Play Store repassa ao app o convite que estava no link, para você entrar no grupo sem colar nada. Se a igreja assinar o DaCapo, o pagamento é feito e guardado pelo Google Play; o app recebe só a confirmação de que a assinatura está ativa, nunca os dados do cartão.</li>
+<li><b>Lista de cortesias</b>: para saber se uma igreja tem isenção ou cortesia, o app consulta uma lista pública no site do DaCapo que contém apenas um código (resumo criptográfico SHA-256) de cada e-mail de maestro, nunca o e-mail em si.</li>
 <li><b>is.gd</b>: serviço que encurta os links de convite e de visitantes. O endereço completo do link é enviado a ele para gerar o link curto.</li>
 <li><b>Membros do mesmo ministério</b>: veem nome, foto, aniversário (dia e mês), mensagens do chat e os eventos em que estão escalados.</li>
 <li><b>Visitantes</b>: quem recebe um link de visitante vê só os eventos e as partituras daquele instrumento, até a data de validade escolhida pelo maestro.</li>
