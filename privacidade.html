@@ -40,6 +40,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--linha);vertical-align:top}
 th{color:var(--verde);font-weight:600}
 </style>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
 </head>
 <body>
 <header><div class="in">
@@ -56,7 +58,7 @@ th{color:var(--verde);font-weight:600}
 <a href="#quem">Quem somos</a><a href="#dados">Dados usados</a><a href="#onde">Onde ficam</a><a href="#google">Google</a><a href="#compartilha">Com quem</a><a href="#excluir">Excluir dados</a><a href="#direitos">Seus direitos</a><a href="#contato">Contato</a>
 </div></nav>
 <main>
-<p class="atual">Atualizada em 27 de dezembro de 2026.</p>
+<p class="atual">Atualizada em 31 de dezembro de 2026.</p>
 <h2 id="quem">Quem somos e quem cuida dos dados</h2>
 <p>O DaCapo é um aplicativo para Android e para a web. Cada orquestra ou ministério usa o DaCapo com a conta Google do seu <b>maestro responsável</b>, que decide quem entra, o que cada músico vê e quais dados são cadastrados. Para a LGPD (Lei 13.709/2018), o maestro responsável (ou a igreja que ele representa) é o <b>controlador</b> dos dados do seu grupo. O desenvolvedor do DaCapo fornece o aplicativo e não recebe nem guarda esses dados em servidores próprios.</p>
 <h2 id="dados">Que dados o app usa</h2>
@@ -82,6 +84,9 @@ th{color:var(--verde);font-weight:600}
 <li>Quando o músico confirma ou recusa a participação num evento, a resposta é gravada na planilha <b>“Base DaCapo”</b>, no Google Drive do maestro, para o maestro acompanhar a escala.</li>
 <li>Os lembretes na véspera dos eventos são agendados <b>no próprio celular</b>, com os dados do evento que o app já recebeu, sem passar por servidores do DaCapo. As sobreposições de compasso que o músico monta também ficam guardadas só no aparelho dele.</li>
 <li>Enquanto uma partitura está aberta no app Android, o DaCapo bloqueia print e gravação de tela, a menos que o maestro desligue essa proteção.</li>
+<li>Quando o app lê o nome dos instrumentos num PDF escaneado, o reconhecimento de texto roda <b>no próprio aparelho</b>. Na versão web, o programa de reconhecimento é baixado de uma rede pública de distribuição de arquivos (jsDelivr), mas a partitura não é enviada a ela.</li>
+<li>O widget da tela inicial mostra a próxima escala e as novidades com os dados que o app já recebe pelo link do maestro. Ele guarda esse resumo só no aparelho e o atualiza a cada 25 minutos.</li>
+<li>Partituras compartilhadas de outros apps (WhatsApp, Telegram, gerenciador de arquivos) só são lidas quando você escolhe o DaCapo, e vão para o Drive do maestro como as enviadas pelo app.</li>
 <li>Se o app apresentar um erro, ele anota a mensagem técnica no próprio aparelho (sem senhas, links pessoais ou e-mails). Esse registro só sai do celular se você tocar em <b>“Enviar relatório de problema”</b> e escolher por onde enviar.</li>
 </ul>
 <h2 id="google">Uso das informações do Google</h2>

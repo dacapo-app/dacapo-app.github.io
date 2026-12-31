@@ -40,11 +40,13 @@ footer{border-top:1px solid var(--linha);margin-top:48px;padding:24px 0 40px;fon
 footer a{margin-right:16px}
 @media print{header{background:none;color:#000}figure{break-inside:avoid}.topo{display:none}}
 </style>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
 </head>
 <body>
 <header><div class="in"><img src="manual/logo.webp" alt="Logo do DaCapo"><div><h1>Manual do DaCapo</h1><p>Todos os recursos para o maestro e para o músico. <a href="./">← Voltar ao site</a></p></div></div></header>
 <main class="in">
-<div id="sumario"><nav class="sumario" aria-label="Sumário"><b>Sumário</b><ol><li><a href="#comecar">Antes de começar</a></li><li><a href="#maestro">Manual do maestro</a><ol><li><a href="#m-inicio">Área do maestro</a></li><li><a href="#m-musicas">Músicas e partituras</a></li><li><a href="#m-instrumentos">Instrumentos e afinações</a></li><li><a href="#m-vozes">Classificações vocais</a></li><li><a href="#m-musicos">Músicos</a></li><li><a href="#m-convite">Convidar músicos</a></li><li><a href="#m-eventos">Eventos e escalas</a></li><li><a href="#m-avisar">Avisar os músicos (WhatsApp)</a></li><li><a href="#m-config">Configurações</a></li><li><a href="#m-drive">Drive e espaço</a></li><li><a href="#m-chat">Chat do ministério</a></li><li><a href="#m-patrimonio">Patrimônio</a></li><li><a href="#m-visitantes">Visitantes</a></li></ol></li><li><a href="#musico">Manual do músico</a><ol><li><a href="#u-entrar">Entrar no DaCapo</a></li><li><a href="#u-inicio">Início</a></li><li><a href="#u-acervo">Acervo e página da música</a></li><li><a href="#u-eventos">Eventos e confirmação</a></li><li><a href="#u-leitor">Leitor de partitura</a></li><li><a href="#u-tocar">Tocar a partitura e estudar trechos</a></li><li><a href="#u-metronomo">Metrônomo e áudio de ensaio</a></li><li><a href="#u-afinacao">Partituras da mesma afinação</a></li><li><a href="#u-sobrepor">Sobreposição de compasso</a></li><li><a href="#u-offline">Sem internet</a></li><li><a href="#u-avisos">Avisos e chat</a></li><li><a href="#duvidas">Dúvidas frequentes</a></li></ol></li></ol></nav></div>
+<div id="sumario"><nav class="sumario" aria-label="Sumário"><b>Sumário</b><ol><li><a href="#comecar">Antes de começar</a></li><li><a href="#maestro">Manual do maestro</a><ol><li><a href="#m-inicio">Área do maestro</a></li><li><a href="#m-musicas">Músicas e partituras</a></li><li><a href="#m-importar">Importar várias músicas de uma vez</a></li><li><a href="#m-compartilhar">Receber do WhatsApp e do Telegram</a></li><li><a href="#m-organizar">Filtro, ano e músicas novas</a></li><li><a href="#m-instrumentos">Instrumentos e afinações</a></li><li><a href="#m-vozes">Classificações vocais</a></li><li><a href="#m-musicos">Músicos</a></li><li><a href="#m-convite">Convidar músicos</a></li><li><a href="#m-eventos">Eventos e escalas</a></li><li><a href="#m-avisar">Avisar os músicos (WhatsApp)</a></li><li><a href="#m-config">Configurações</a></li><li><a href="#m-widget">Widget na tela inicial</a></li><li><a href="#m-drive">Drive e espaço</a></li><li><a href="#m-chat">Chat do ministério</a></li><li><a href="#m-patrimonio">Patrimônio</a></li><li><a href="#m-visitantes">Visitantes</a></li></ol></li><li><a href="#musico">Manual do músico</a><ol><li><a href="#u-entrar">Entrar no DaCapo</a></li><li><a href="#u-inicio">Início</a></li><li><a href="#u-novas">Músicas novas</a></li><li><a href="#u-acervo">Acervo e página da música</a></li><li><a href="#u-eventos">Eventos e confirmação</a></li><li><a href="#u-leitor">Leitor de partitura</a></li><li><a href="#u-tocar">Tocar a partitura e estudar trechos</a></li><li><a href="#u-metronomo">Metrônomo e áudio de ensaio</a></li><li><a href="#u-afinacao">Partituras da mesma afinação</a></li><li><a href="#u-transpor">Transpor uma partitura</a></li><li><a href="#u-sobrepor">Sobreposição de compasso</a></li><li><a href="#u-offline">Sem internet</a></li><li><a href="#u-avisos">Avisos e chat</a></li><li><a href="#duvidas">Dúvidas frequentes</a></li></ol></li></ol></nav></div>
 <section id="comecar"><h2>Antes de começar</h2>
 <p>O DaCapo organiza a vida musical da igreja: partituras, áudios de ensaio, eventos, escalas, avisos, chat e patrimônio da <b>Orquestra</b> e do <b>Ministério de Louvor</b>. Existem dois tipos de pessoa no app:</p>
 <ul>
@@ -98,6 +100,30 @@ footer a{margin-right:16px}
 <li><span class="tag bom">✓ toca</span>: o músico vai conseguir reproduzir a partitura e usar a sobreposição de compasso.</li>
 <li><span class="tag ruim">⚠ notas não legíveis</span>: a partitura aparece normalmente para o músico, mas <b>não toca</b> nem permite sobrepor. Isso acontece com PDF escaneado ou exportado como imagem. Se puder, exporte o PDF direto do programa de partitura (MuseScore, Finale, Sibelius, Dorico). Na lista de músicas aparece <span class="tag ruim">⚠ parte sem notas legíveis</span>.</li>
 </ul>
+<p class="topo"><a href="#sumario">↑ Sumário</a></p></section><section id="m-importar"><h2>Importar várias músicas de uma vez</h2>
+<div class="figs"><figure><img src="manual/n01_musicas.webp" alt="Lista de músicas com Importar várias músicas e o Filtro." loading="lazy"><figcaption>Lista de músicas com Importar várias músicas e o Filtro.</figcaption></figure><figure><img src="manual/n02_importar.webp" alt="O app agrupa os arquivos por música; confira antes de importar." loading="lazy"><figcaption>O app agrupa os arquivos por música; confira antes de importar.</figcaption></figure><figure><img src="manual/n03_conferencia.webp" alt="Conferência das partes: Flauta I e II ficam juntas." loading="lazy"><figcaption>Conferência das partes: Flauta I e II ficam juntas.</figcaption></figure></div>
+<p>Em <b>Músicas</b>, toque em <b>📥 Importar várias músicas</b> e escolha ou arraste todos os arquivos de uma vez. Pode ser uma pasta inteira de PDFs, um <b>.zip</b> ou um <b>.rar</b>.</p>
+<ul>
+<li><b>Agrupamento pelo título</b>: arquivos com o mesmo nome de música viram uma música só. PDFs com o nome de um instrumento apenas (ex.: <i>Sax tenor.pdf</i>) ficam juntos numa música, com o título tirado do MP3 que vier junto.</li>
+<li><b>MP3</b>: entra como áudio de ensaio da música.</li>
+<li><b>PDF com todas as partes</b>: o app lê o nome do instrumento no topo de cada página e separa as partes sozinho. Partes como <i>Clarinete 1</i> e <i>Clarinete 2</i> ficam <b>juntas</b> no mesmo instrumento, em dois arquivos. Se quiser juntar uma parte com a de cima, toque em <b>⤒ Juntar com a de cima</b>.</li>
+<li><b>PDF escaneado</b>: quando a página é uma imagem, o app reconhece o texto do cabeçalho (leva cerca de 1 a 2 segundos por página) para achar o instrumento. A partitura escaneada continua sem tocar.</li>
+<li><b>Nomes que o app entende</b>: <i>Sax Si♭</i> vai para Sax tenor, <i>Sax Mi♭</i> para Sax alto, <i>Cb acústico</i> para Contrabaixo, <i>Trombone baixo</i> para Trombone e <i>Base</i> vai para Teclado e Bateria.</li>
+<li>Antes de importar, confira o <b>Vai para</b> de cada parte. As marcadas com <b>+ Cadastrar</b> criam o instrumento em Configurações.</li>
+</ul>
+<h3>Enviar de novo os mesmos arquivos</h3>
+<p>Se a música já existe, o app adiciona só o que falta. As partes que já estão lá aparecem como <b>✓ Já está na música</b> e não são enviadas de novo. Assim você pode completar uma música sem apagar nada.</p>
+<p class="topo"><a href="#sumario">↑ Sumário</a></p></section><section id="m-compartilhar"><h2>Receber partituras do WhatsApp e do Telegram</h2>
+<div class="figs"><figure><img src="manual/n04_recebida.webp" alt="Partitura recebida: cadastre como nova música ou adicione a uma existente." loading="lazy"><figcaption>Partitura recebida: cadastre como nova música ou adicione a uma existente.</figcaption></figure></div>
+<p>No app Android, abra o PDF (ou o .zip, .rar ou a imagem) no WhatsApp, Telegram ou no gerenciador de arquivos, toque em <b>Compartilhar</b> e escolha <b>DaCapo</b>.</p>
+<ul>
+<li>Escolha <b>Cadastrar como nova música</b> ou busque a música já cadastrada para adicionar as partes.</li>
+<li>O app separa os instrumentos como na importação, e você confere antes de salvar.</li>
+<li>Ao terminar, o DaCapo <b>volta para o app de onde você veio</b> (o grupo do Telegram, por exemplo), para você encaminhar o próximo arquivo.</li>
+</ul>
+<p class="topo"><a href="#sumario">↑ Sumário</a></p></section><section id="m-organizar"><h2>Filtro, ano e músicas novas</h2>
+<p>No cadastro da música há os campos <b>Ano</b> e <b>Filtros</b> (palavras suas, separadas por vírgula, como <i>Natal, Santa Ceia, Hino</i>). Na lista de músicas e no acervo dos músicos, o seletor <b>Filtro</b> mostra as músicas <b>por ano</b>, <b>por compositor</b> ou por um dos seus filtros.</p>
+<p>Músicas cadastradas nos últimos 30 dias aparecem como <b>🆕 Nova</b> para os músicos. Eles recebem um aviso, veem uma faixa verde no Início e o número de novidades no botão do acervo. Veja <a href="#u-novas">Músicas novas</a> no manual do músico.</p>
 <p class="topo"><a href="#sumario">↑ Sumário</a></p></section><section id="m-instrumentos"><h2>Instrumentos e afinações</h2>
 <div class="figs"><figure><img src="manual/m11_config_inst.webp" alt="Configurações → Instrumentos: nome e afinação." loading="lazy"><figcaption>Configurações → Instrumentos: nome e afinação.</figcaption></figure></div>
 <p>Em <b>Configurações → Instrumentos</b> (ou no cartão <b>Instrumentos</b>) você cadastra cada instrumento com a sua <b>afinação</b> (Dó, Si♭, Mi♭, Fá…). Os instrumentos aparecem agrupados por afinação.</p>
@@ -119,8 +145,10 @@ footer a{margin-right:16px}
 <h3>Permissões especiais</h3>
 <ul>
 <li><b>Liberar partituras da mesma afinação</b>: além da sua, o músico vê as partituras dos outros instrumentos com a mesma afinação, para cobrir quem faltar (ex.: o sax tenor vê a do trompete, os dois em Si♭).</li>
-<li><b>Permitir sobreposição de compasso</b>: o músico pode colocar, num compasso da partitura dele, o trecho de outro instrumento da mesma afinação. Só funciona com a opção acima ligada.</li>
+<li><b>Permitir sobreposição de compasso</b>: o músico pode colocar, num compasso da partitura dele, o trecho de outro instrumento da mesma afinação. Só funciona com a opção acima ligada.</li><li><b>Liberar partituras de outros instrumentos, com transposição</b>: o músico vê as partituras de todos os instrumentos da música e pode usar o botão <b>🔀 Transpor</b> para reescrever uma delas no instrumento dele (ex.: o trombone faltou e o sax tenor toca a parte dele). Veja <a href="#u-transpor">Transpor uma partitura</a>.</li>
 </ul>
+<div class="figs"><figure><img src="manual/n10_permissao.webp" alt="Permissões especiais no cadastro do músico." loading="lazy"><figcaption>Permissões especiais no cadastro do músico.</figcaption></figure></div>
+
 <h3 id="m-auxiliar">Maestro auxiliar</h3>
 <p>Em <b>Também é maestro?</b>, marque <b>Dar acesso de maestro a esta pessoa</b> e escolha <b>o que ela pode fazer</b> (Músicas e partituras, Eventos, Chat, Músicos, Patrimônio, Instrumentos e configurações) e <b>em quais ministérios</b>. Ela entra com o mesmo e-mail e vê a área do maestro só com o que você marcou. A pasta <i>DaCapo</i> do seu Drive é compartilhada com ela como editora.</p>
 <h3>Seu próprio cadastro de músico</h3>
@@ -188,6 +216,14 @@ footer a{margin-right:16px}
 </ul>
 <h3 id="m-linkweb">Link de acesso web</h3>
 <p>Gera um endereço curto (como <i>is.gd/orquestra_suaigreja</i>) para abrir o DaCapo no <b>navegador do computador ou do iPhone</b>. Ele vai junto nos convites. Cada pessoa entra com a conta Google dela e vê só o que o cadastro permite. Há também um <b>link de maestro</b>, que só a sua conta consegue abrir.</p>
+<p class="topo"><a href="#sumario">↑ Sumário</a></p></section><section id="m-widget"><h2>Widget na tela inicial</h2>
+<div class="figs"><figure><img src="manual/n09_widget.webp" alt="Widget do DaCapo: próxima escala e novidades." loading="lazy"><figcaption>Widget do DaCapo: próxima escala e novidades.</figcaption></figure></div>
+<p>No app Android, o DaCapo tem um widget para a tela inicial do celular. Ele mostra a <b>próxima escala</b> (data, evento e local) e as <b>novidades</b>: músicas novas, avisos e mensagens, com a contagem de cada ministério quando você participa de mais de um.</p>
+<ul>
+<li>Para adicionar: toque em <b>Adicionar à tela inicial</b> no cartão “Veja as novidades sem abrir o app” (na Área do maestro ou no Início do músico), ou segure um espaço vazio da tela inicial, toque em <b>Widgets</b> e escolha <b>DaCapo</b>.</li>
+<li>Ele se atualiza sozinho a cada 25 minutos. Toque em <b>⟳</b> para atualizar na hora.</li>
+<li>Toque num item para abrir direto a música, o evento ou o aviso.</li>
+</ul>
 <p class="topo"><a href="#sumario">↑ Sumário</a></p></section><section id="m-drive"><h2>Drive e espaço</h2>
 <div class="figs"><figure><img src="manual/m15_drive.webp" alt="Drive e planilha: onde cada coisa fica." loading="lazy"><figcaption>Drive e planilha: onde cada coisa fica.</figcaption></figure></div>
 <p><b>Drive e planilha</b> mostra a estrutura no seu Google Drive: a pasta <i>DaCapo</i>, a planilha <i>Base DaCapo</i> (abas de Usuários, Partituras, Instrumentos, Eventos, Recados, Configurações…), a pasta <i>Acessos dos músicos</i> (um arquivo por músico, compartilhado só com ele) e a pasta <i>Partituras</i>, uma subpasta por música.</p>
@@ -212,6 +248,10 @@ footer a{margin-right:16px}
 <div class="figs"><figure><img src="manual/u01_inicio.webp" alt="Seu espaço de ensaio." loading="lazy"><figcaption>Seu espaço de ensaio.</figcaption></figure></div>
 <p>O <b>Início</b> mostra o seu nome e naipes, os <b>próximos eventos</b> (com “Você está na escala” quando for o caso), os <b>aniversariantes do mês</b> e, quando houver, os instrumentos do patrimônio que estão com você.</p>
 <p>Na barra de baixo: <b>Início</b>, um botão para o acervo de cada ministério (ex.: <b>Min. Louvor</b>), <b>Eventos</b>, <b>Chat</b> e <b>Avisos</b>. O número no sino mostra os avisos novos, e some quando você os abre.</p>
+<p class="topo"><a href="#sumario">↑ Sumário</a></p></section><section id="u-novas"><h2>Músicas novas</h2>
+<div class="figs"><figure><img src="manual/n05_inicio_novas.webp" alt="Faixa de músicas novas no Início." loading="lazy"><figcaption>Faixa de músicas novas no Início.</figcaption></figure><figure><img src="manual/n06_acervo.webp" alt="Acervo com o filtro Novas e a etiqueta 🆕 Nova." loading="lazy"><figcaption>Acervo com o filtro Novas e a etiqueta 🆕 Nova.</figcaption></figure></div>
+<p>Quando o maestro cadastra uma música, ela aparece com a etiqueta <b>🆕 Nova</b> por 30 dias. Você recebe um aviso, o Início mostra uma faixa verde com as músicas novas e o botão do acervo mostra quantas são.</p>
+<p>No acervo, toque em <b>Novas</b> para ver só elas. Use também o seletor <b>Filtro</b> para ver as músicas por ano, por compositor ou pelos filtros do maestro.</p>
 <p class="topo"><a href="#sumario">↑ Sumário</a></p></section><section id="u-acervo"><h2>Acervo e página da música</h2>
 <div class="figs"><figure><img src="manual/u07_acervo.webp" alt="Acervo do ministério, com filtros." loading="lazy"><figcaption>Acervo do ministério, com filtros.</figcaption></figure><figure><img src="manual/u08_musica.webp" alt="Página da música." loading="lazy"><figcaption>Página da música.</figcaption></figure></div>
 <p>No acervo aparecem só as músicas que têm parte para o seu instrumento ou voz (e as marcadas como Tutti). Use a busca e os filtros (ex.: <b>🎺 Metais</b>, <b>🎻 Orquestra</b>).</p>
@@ -275,6 +315,16 @@ footer a{margin-right:16px}
 </ul>
 <p class="topo"><a href="#sumario">↑ Sumário</a></p></section><section id="u-afinacao"><h2>Partituras da mesma afinação</h2>
 <p>Quando o maestro libera, a página da música mostra <b>Outras partituras na mesma afinação</b>: por exemplo, quem toca sax tenor vê também as partes de trompete e clarinete (todos em Si♭). Assim você cobre um músico que faltou, lendo a parte dele sem precisar transpor.</p>
+<p class="topo"><a href="#sumario">↑ Sumário</a></p></section><section id="u-transpor"><h2>Transpor uma partitura</h2>
+<div class="figs"><figure><img src="manual/n07_transpor.webp" alt="Escolha de quem é a partitura e para qual instrumento." loading="lazy"><figcaption>Escolha de quem é a partitura e para qual instrumento.</figcaption></figure><figure><img src="manual/n08_trecho.webp" alt="Trecho transposto no alto, com a sua partitura embaixo." loading="lazy"><figcaption>Trecho transposto no alto, com a sua partitura embaixo.</figcaption></figure></div>
+<p>Se o maestro liberou, você pode tocar a parte de outro instrumento reescrita para o seu. No leitor, toque em <b>🔀 Transpor</b>:</p>
+<ol>
+<li>Em <b>Partitura de</b>, escolha a parte que quer tocar (ex.: Trombone).</li>
+<li>Em <b>Para eu tocar no</b>, escolha o seu instrumento (ex.: Sax tenor). O app já corrige a afinação e a clave.</li>
+<li>Em <b>Trecho</b>, escolha <b>Toda a partitura</b> ou <b>Só alguns compassos</b>, e toque em <b>Transpor</b>.</li>
+</ol>
+<p>Com <b>Só alguns compassos</b>, o trecho transposto fica fixo no alto da tela e a sua partitura continua embaixo. Toque em <b>▶ Ouvir</b> para escutar e em <b>✕</b> para fechar.</p>
+<p>A leitura automática pode errar alguma nota ou ritmo. Os compassos com dúvida ganham um <b>⚠</b> e o total aparece no resumo: confira esses compassos com o maestro. Mudanças de tom no meio da música são mantidas.</p>
 <p class="topo"><a href="#sumario">↑ Sumário</a></p></section><section id="u-sobrepor"><h2>Sobreposição de compasso</h2>
 <div class="figs"><figure><img src="manual/r03_sobrepor_painel.webp" alt="Escolha de qual instrumento vem o trecho." loading="lazy"><figcaption>Escolha de qual instrumento vem o trecho.</figcaption></figure><figure><img src="manual/r04_sobrepor_faixa.webp" alt="O trecho aparece no topo; o compasso marcado fica com contorno azul." loading="lazy"><figcaption>O trecho aparece no topo; o compasso marcado fica com contorno azul.</figcaption></figure></div>
 <p>Serve para trazer, para dentro da <b>sua</b> partitura, um trecho de outro instrumento da mesma afinação (ex.: o solo do trompete que você vai cobrir no sax).</p>
@@ -309,6 +359,10 @@ footer a{margin-right:16px}
 <dd>O lembrete é do app Android. Verifique se as notificações do DaCapo estão permitidas nas configurações do celular e abra o app ao menos uma vez depois de ser escalado, para ele receber o evento.</dd>
 <dt>Um músico diz que não está vendo uma música nova.</dt>
 <dd>Peça para ele tocar em Atualizar ou reabrir o app. Se continuar, use “Atualizar o acesso de todos os músicos” na Área do maestro.</dd>
+<dt>Encaminhei um PDF com várias partes e foi tudo para a grade.</dt>
+<dd>Atualize o app para a versão mais nova, que reconhece também PDFs escaneados. Depois envie o mesmo arquivo de novo para a mesma música: o app adiciona só as partes que faltam.</dd>
+<dt>O widget não mostra as novidades.</dt>
+<dd>Toque em ⟳ no widget. Se continuar, abra o app uma vez como maestro: ele atualiza o serviço que alimenta o widget.</dd>
 <dt>O link pessoal de um músico foi parar em outras mãos.</dt>
 <dd>No cadastro do músico, gere um novo link e envie o convite de novo. O link antigo para de funcionar.</dd>
 <dt>Onde ficam os meus dados?</dt>
